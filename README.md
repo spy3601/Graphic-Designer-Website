@@ -21,7 +21,7 @@ React 19, React Router 7 and Vite 6, with plain CSS and the Ubuntu Mono font.
 You need [Node.js](https://nodejs.org) 20 or newer.
 
 ```bash
-git clone https://github.com/chuchainz/Graphic-Designer-Website.git
+git clone https://github.com/spy3601/Graphic-Designer-Website.git
 cd Graphic-Designer-Website
 npm install
 npm run dev
@@ -53,7 +53,7 @@ To add a project:
 
 ## Deploy
 
-Every push to `main` publishes the site to GitHub Pages at https://chuchainz.github.io/Graphic-Designer-Website/, using `.github/workflows/pages.yml`. This needs **Settings > Pages > Source** set to **GitHub Actions**.
+Every push to `main` publishes the site to GitHub Pages at https://spy3601.github.io/Graphic-Designer-Website/, using `.github/workflows/pages.yml`. This needs **Settings > Pages > Source** set to **GitHub Actions**.
 
 It can also be hosted on Netlify or Vercel with the build command `npm run build` and output folder `dist`.
 
