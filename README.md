@@ -53,7 +53,9 @@ To add a project:
 
 ## Deploy
 
-The build command is `npm run build` and the output folder is `dist`. Routing is already set up for Netlify (`public/_redirects`) and Vercel (`vercel.json`), so links like `/about` work when opened directly.
+Every push to `main` publishes the site to GitHub Pages at https://chuchainz.github.io/Graphic-Designer-Website/, using `.github/workflows/pages.yml`. This needs **Settings > Pages > Source** set to **GitHub Actions**.
+
+It can also be hosted on Netlify or Vercel with the build command `npm run build` and output folder `dist`.
 
 ## Credits
 

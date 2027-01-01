@@ -3,7 +3,8 @@ import { Link, Route, Routes, useLocation, useParams } from 'react-router-dom'
 import { projects, site } from './content.js'
 import sizes from './images.json'
 
-const src = (name, ext = 'webp') => `/work/${name}.${ext}`
+const BASE = import.meta.env.BASE_URL
+const src = (name, ext = 'webp') => `${BASE}work/${name}.${ext}`
 
 function LinkedIn() {
   return (
@@ -92,7 +93,7 @@ function About() {
   return (
     <main className="about">
       {site.portrait ? (
-        <img className="portrait" src={site.portrait} alt="Portrait of Kyanh Khuong" />
+        <img className="portrait" src={BASE + site.portrait} alt="Portrait of Kyanh Khuong" />
       ) : (
         <div className="portrait placeholder">Photo coming soon</div>
       )}

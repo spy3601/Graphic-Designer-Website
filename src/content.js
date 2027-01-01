@@ -6,7 +6,7 @@ export const site = {
   linkedin: 'https://www.linkedin.com/in/kyanh-khuong-21381a212/',
   // To change the portrait: replace public/portrait.jpg, or put a new photo in public/
   // and update this path. null shows a placeholder.
-  portrait: '/portrait.jpg',
+  portrait: 'portrait.jpg',
 }
 
 // Each project page is a list of rows; each row holds 1-4 images or videos.
